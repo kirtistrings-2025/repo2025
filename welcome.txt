@@ -1,0 +1,1 @@
+this is jenkins master server where git is installed
